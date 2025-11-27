@@ -166,10 +166,10 @@ const Landing = () => {
               <p className="text-2xl md:text-3xl font-semibold text-forest-dark">
                 Avry brings clarity.
               </p>
-              <p className="text-xl text-neutral-500">
+              <p className="text-4xl md:text-5xl font-bold text-neutral-900 mt-8">
                 68% pay unnecessary fees.
               </p>
-              <p className="text-xl text-forest-medium font-medium">
+              <p className="text-2xl md:text-3xl font-semibold text-forest-medium">
                 Avry eliminates them.
               </p>
             </div>
