@@ -51,7 +51,7 @@ const Landing = () => {
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-avry-charcoal mb-8 leading-tight">
             Say goodbye to wasteful fees. Say hello to the future of homebuying.
           </h1>
-          <p className="text-xl md:text-2xl text-avry-gray mb-16 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-xl md:text-2xl text-avry-slate mb-16 max-w-3xl mx-auto leading-relaxed">
             Avry is your AI guide to making state-compliant, commission-free offers on homes and apartments.
           </p>
           
