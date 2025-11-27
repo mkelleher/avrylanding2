@@ -107,7 +107,7 @@ const Landing = () => {
                   <Home className="w-10 h-10 text-avry-teal" />
                 </div>
                 <h3 className="text-2xl font-bold text-avry-charcoal mb-6">Zero commissions</h3>
-                <p className="text-avry-gray leading-relaxed text-lg">
+                <p className="text-avry-slate leading-relaxed text-lg">
                   Lock in commission-free homebuying for life.
                 </p>
               </CardContent>
@@ -120,7 +120,7 @@ const Landing = () => {
                   <Shield className="w-10 h-10 text-avry-teal" />
                 </div>
                 <h3 className="text-2xl font-bold text-avry-charcoal mb-6">State-compliant</h3>
-                <p className="text-avry-gray leading-relaxed text-lg">
+                <p className="text-avry-slate leading-relaxed text-lg">
                   Every offer is legally correct and state-approved.
                 </p>
               </CardContent>
@@ -133,7 +133,7 @@ const Landing = () => {
                   <Sparkles className="w-10 h-10 text-avry-teal" />
                 </div>
                 <h3 className="text-2xl font-bold text-avry-charcoal mb-6">AI guidance</h3>
-                <p className="text-avry-gray leading-relaxed text-lg">
+                <p className="text-avry-slate leading-relaxed text-lg">
                   It's like having an expert watching over every step.
                 </p>
               </CardContent>
@@ -146,7 +146,7 @@ const Landing = () => {
                   <DollarSign className="w-10 h-10 text-avry-teal" />
                 </div>
                 <h3 className="text-2xl font-bold text-avry-charcoal mb-6">Get cash back</h3>
-                <p className="text-avry-gray leading-relaxed text-lg">
+                <p className="text-avry-slate leading-relaxed text-lg">
                   Avry automatically requests a legal seller credit for you.
                 </p>
               </CardContent>
