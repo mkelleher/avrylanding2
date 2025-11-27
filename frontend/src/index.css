@@ -140,8 +140,16 @@ code {
   color: var(--avry-gray);
 }
 
+.text-avry-slate {
+  color: var(--avry-slate);
+}
+
 .border-avry-teal {
   border-color: var(--avry-teal);
+}
+
+.border-avry-slate {
+  border-color: var(--avry-slate);
 }
 
 .hover\:bg-avry-teal:hover {
