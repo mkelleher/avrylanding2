@@ -73,7 +73,7 @@ const Landing = () => {
               type="submit"
               className="h-14 px-8 text-lg bg-forest-dark hover:bg-forest-medium transition-all duration-300 transform hover:scale-105 whitespace-nowrap"
             >
-              Become a founding commission-free home offers
+              Become a founding rebel and earn unlimited commission-free offers for life
             </Button>
           </form>
         </div>
