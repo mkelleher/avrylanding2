@@ -175,8 +175,8 @@ const Landing = () => {
             </div>
 
             {/* Stat 2 */}
-            <div className="space-y-4 pt-8 border-t border-neutral-200">
-              <h2 className="text-3xl md:text-4xl font-bold text-neutral-900">
+            <div className="space-y-4">
+              <h2 className="text-4xl md:text-5xl font-bold text-neutral-900">
                 1 in 3 offers are rejected due to form errors.
               </h2>
               <p className="text-2xl md:text-3xl font-semibold text-forest-dark">
