@@ -76,6 +76,7 @@ const Landing = () => {
               Join the waitlist
             </Button>
           </form>
+          <p className="text-base text-avry-charcoal font-medium mb-2">Become a Founding Rebel. Earn zero commission offers for life.</p>
           <p className="text-sm text-avry-slate">No spam. Early access only.</p>
         </div>
       </section>
