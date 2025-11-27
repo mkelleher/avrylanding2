@@ -65,7 +65,7 @@ const Landing = () => {
                   setEmail(e.target.value);
                   setEmailError('');
                 }}
-                className="h-14 px-6 text-lg bg-avry-white border-2 border-avry-gray focus:border-avry-teal transition-colors"
+                className="h-14 px-6 text-lg bg-avry-white border-2 border-avry-slate focus:border-avry-teal transition-colors"
               />
               {emailError && <p className="text-red-500 text-sm mt-2 text-left">{emailError}</p>}
             </div>
@@ -76,7 +76,7 @@ const Landing = () => {
               Join the waitlist
             </Button>
           </form>
-          <p className="text-sm text-avry-gray">No spam. Early access only.</p>
+          <p className="text-sm text-avry-slate">No spam. Early access only.</p>
         </div>
       </section>
 
