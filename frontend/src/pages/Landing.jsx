@@ -205,10 +205,11 @@ const Landing = () => {
           </h2>
           <Button 
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="h-16 px-12 text-xl bg-avry-teal hover:bg-opacity-90 text-avry-white transition-all duration-300 transform hover:scale-105"
+            className="h-16 px-12 text-xl bg-avry-teal hover:bg-opacity-90 text-avry-white transition-all duration-300 transform hover:scale-105 mb-4"
           >
             Join the waitlist
           </Button>
+          <p className="text-base text-avry-charcoal font-medium">Become a Founding Rebel. Earn zero commission offers for life.</p>
         </div>
       </section>
 
