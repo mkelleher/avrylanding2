@@ -220,7 +220,7 @@ const Landing = () => {
               <div className="w-3 h-3 bg-avry-charcoal rounded-full"></div>
               <div className="w-3 h-3 bg-avry-charcoal" style={{ clipPath: 'polygon(50% 0%, 0% 100%, 100% 100%)' }}></div>
             </div>
-            <p className="text-avry-gray text-sm">
+            <p className="text-avry-slate text-sm">
               © 2026 Avry Technologies
             </p>
           </div>
