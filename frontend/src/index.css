@@ -45,11 +45,13 @@ code {
         --chart-5: 27 87% 67%;
         --radius: 0.5rem;
 
-        /* Custom Avry Colors */
-        --forest-dark: 158 65% 18%;
-        --forest-medium: 158 55% 35%;
-        --forest-light: 158 45% 92%;
-        --neutral-50: 210 20% 98%;
+        /* Avry Brand Colors */
+        --avry-white: #FFFFFF;
+        --avry-offwhite: #F7F9FB;
+        --avry-charcoal: #1C1F21;
+        --avry-teal: #2AC4BA;
+        --avry-mint: #D9F8F4;
+        --avry-gray: #A9B4C0;
     }
   .dark {
         --background: 0 0% 3.9%;
@@ -88,33 +90,61 @@ code {
     }
 }
 
-/* Custom utility classes for Avry colors */
-.bg-forest-dark {
-  background-color: hsl(var(--forest-dark));
+/* Avry Brand Color Utilities */
+.bg-avry-white {
+  background-color: var(--avry-white);
 }
 
-.bg-forest-medium {
-  background-color: hsl(var(--forest-medium));
+.bg-avry-offwhite {
+  background-color: var(--avry-offwhite);
 }
 
-.bg-forest-light {
-  background-color: hsl(var(--forest-light));
+.bg-avry-charcoal {
+  background-color: var(--avry-charcoal);
 }
 
-.text-forest-dark {
-  color: hsl(var(--forest-dark));
+.bg-avry-teal {
+  background-color: var(--avry-teal);
 }
 
-.text-forest-medium {
-  color: hsl(var(--forest-medium));
+.bg-avry-mint {
+  background-color: var(--avry-mint);
 }
 
-.border-forest-medium {
-  border-color: hsl(var(--forest-medium));
+.bg-avry-gray {
+  background-color: var(--avry-gray);
 }
 
-.hover\:bg-forest-medium:hover {
-  background-color: hsl(var(--forest-medium));
+.text-avry-white {
+  color: var(--avry-white);
+}
+
+.text-avry-offwhite {
+  color: var(--avry-offwhite);
+}
+
+.text-avry-charcoal {
+  color: var(--avry-charcoal);
+}
+
+.text-avry-teal {
+  color: var(--avry-teal);
+}
+
+.text-avry-mint {
+  color: var(--avry-mint);
+}
+
+.text-avry-gray {
+  color: var(--avry-gray);
+}
+
+.border-avry-teal {
+  border-color: var(--avry-teal);
+}
+
+.hover\:bg-avry-teal:hover {
+  background-color: var(--avry-teal);
 }
 
 /* Smooth transitions for interactive elements */
@@ -127,4 +157,9 @@ button, input, a {
 /* Remove default focus rings and add custom ones */
 input:focus {
   outline: none;
+}
+
+/* Improved line height for body text */
+body {
+  line-height: 1.7;
 }
